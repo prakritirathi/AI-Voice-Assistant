@@ -1,0 +1,15 @@
+ *{box-sizing:border-box}
+    body{margin:0;padding:0;font-family:system-ui,Roboto,Arial,sans-serif;background:#f4f4f8;display:flex;justify-content:center;align-items:flex-start;min-height:100vh}
+    #assistant{width:95%;max-width:720px;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.12);margin:2rem 0;padding:1.25rem}
+    #messages{height:320px;overflow-y:auto;border:1px solid #ddd;border-radius:8px;padding:.75rem;background:#fafafa}
+    .message{margin:.5rem 0;line-height:1.45}
+    .assistant{font-weight:600;color:#111}
+    .user{text-align:right;color:#555}
+    #controls,#docArea,#savedList{margin-top:1rem}
+    button{padding:.55rem 1.1rem;border:none;border-radius:6px;cursor:pointer;box-shadow:0 3px 6px rgba(0,0,0,.1);font-size:1rem;transition:transform .1s}
+    button:active{transform:scale(.97)}
+    #btnRead,#readSelected,#saveDoc{background:#4e89ff;color:#fff}
+    #btnNew{background:#22c55e;color:#fff;margin-left:.75rem}
+    #deleteSelected{background:#ef4444;color:#fff;margin-left:.5rem}
+    textarea{width:100%;border:1px solid #ccc;border-radius:8px;padding:.75rem;font-size:1rem;resize:vertical;min-height:220px}
+    select{width:100%;padding:.5rem;border-radius:6px;border:1px solid #bbb}
